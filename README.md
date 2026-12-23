@@ -1,6 +1,6 @@
 <p align="left">
   <img src="blackwall.svg" width="100%" alt="WAUN, cloud security, DevSecOps and AI security"/>
-  <img src="johnny-small.gif" width="29%" align="right" alt=""/>
+  <img src="johnny.gif" width="29%" align="right" alt=""/>
   <img src="terminal.svg" width="68%" alt="whoami and focus"/>
   <img src="stack.svg" width="100%" alt="stack"/>
 </p>
